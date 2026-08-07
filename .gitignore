@@ -1,0 +1,9 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Local data / outputs
+data/raw/*
+data/processed/*
+outputs/figures/*
+.ipynb_checkpoints/
